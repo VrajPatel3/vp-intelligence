@@ -1,0 +1,6 @@
+company,job_title,location,required_skills,description
+Google,AI Research Intern,Mountain View,"Python, Machine Learning, TensorFlow","Research machine learning models and evaluate AI systems."
+Microsoft,Data Science Intern,Redmond,"Python, SQL, Pandas, Statistics","Analyze datasets and develop data-driven insights."
+NVIDIA,Machine Learning Intern,Santa Clara,"Python, PyTorch, Deep Learning, CUDA","Develop and test machine learning algorithms."
+Amazon,Applied Scientist Intern,Seattle,"Python, NLP, Machine Learning, AWS","Work on natural language processing and AI applications."
+IBM,AI Research Intern,New York,"Python, Deep Learning, NLP, PyTorch","Explore AI research and build experimental models."
