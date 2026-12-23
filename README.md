@@ -1,4 +1,5 @@
 # VP Intelligence | AI Career Intelligence
+🚀 **Live Demo:** [Launch VP Intelligence](https://vp-intelligence.streamlit.app/)
 
 An interactive AI career intelligence platform that analyzes internship opportunities, identifies in-demand technical skills, evaluates candidate-job compatibility, and highlights skill gaps.
 
@@ -53,7 +54,7 @@ job-market-intelligence/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/VrajPatel3/vp-intelligence.git
 ```
 
 2. Navigate into the project folder:
@@ -82,7 +83,7 @@ These scores are experimental compatibility indicators, not predictions of hirin
 
 ## Project Status
 
-Core features implemented and tested. Preparing for public GitHub release.
+Core features implemented, tested, and deployed publicly on Streamlit Community Cloud.
 
 ## Author
 
